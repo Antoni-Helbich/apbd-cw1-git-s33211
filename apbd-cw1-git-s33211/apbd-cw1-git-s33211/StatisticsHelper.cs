@@ -1,6 +1,24 @@
-﻿namespace apbd_cw1_git_s33211;
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace apbd_cw1_git_s33211;
 
 public class StatisticsHelper
 {
-    
+    static double Max(List<Double> list)
+    {
+        if (list == null || list.Count == 0)
+        {
+            throw new Exception("List is empty");
+        }
+        
+        double max = list[0];
+        for (int i = 1; i < list.Count; i++)
+        {
+            if (list[i] > max)
+            {
+                max = list[i];
+            }
+        }
+        return max;
+    }
 }
