@@ -19,6 +19,10 @@ class Program
         double max = StatisticsHelper.Max(numbers);
         
         Console.WriteLine("Minimalna i maksymalna wartosc z listy: " + min + ", " + max);
+        
+        int[] liczby = [1, 2, 8, 9, 3, 4, 6];
+        Console.WriteLine("Lista: " + string.Join(", ", liczby));
+        Console.WriteLine("Największa wartość z listy: " + StatisticsHelper.CalculateMax(liczby));
     }
 }
 
