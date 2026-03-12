@@ -4,7 +4,7 @@ namespace apbd_cw1_git_s33211;
 
 public class StatisticsHelper
 {
-    static double Max(List<Double> list)
+    public static double Max(List<Double> list)
     {
         if (list == null || list.Count == 0)
         {
@@ -22,7 +22,7 @@ public class StatisticsHelper
         return max;
     }
 
-    static double Min(List<Double> list)
+    public static double Min(List<Double> list)
     {
         if (list == null || list.Count == 0)
         {
