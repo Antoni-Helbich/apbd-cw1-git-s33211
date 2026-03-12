@@ -21,4 +21,23 @@ public class StatisticsHelper
         }
         return max;
     }
+
+    static double Min(List<Double> list)
+    {
+        if (list == null || list.Count == 0)
+        {
+            throw new Exception("List is empty");
+        }
+        double min = list[0];
+        for (int i = 1; i < list.Count; i++)
+        {
+            if (list[i] < min)
+            {
+                min = list[i];
+            }
+        }
+
+        return min;
+    }
+    
 }
