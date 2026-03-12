@@ -20,9 +20,9 @@ class Program
         
         Console.WriteLine("Minimalna i maksymalna wartosc z listy: " + min + ", " + max);
         
-        int[] liczbyArray = [1, 2, 8, 9, 3, 4, 6];
-        Console.WriteLine("Lista: " + string.Join(", ", liczbyArray));
-        Console.WriteLine("Największa wartość z listy: " + StatisticsHelper.CalculateMax(liczbyArray));
+        int[] liczbyTabela = [1, 2, 8, 9, 3, 4, 6];
+        Console.WriteLine("Lista: " + string.Join(", ", liczbyTabela));
+        Console.WriteLine("Największa wartość z listy: " + StatisticsHelper.CalculateMax(liczbyTabela));
     }
 }
 
